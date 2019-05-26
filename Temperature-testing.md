@@ -10,3 +10,6 @@
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-26%2019-18-38.png)  
   
 ## Chart  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-26%2019-21-19.png)  
+  
+## Conclusion  
