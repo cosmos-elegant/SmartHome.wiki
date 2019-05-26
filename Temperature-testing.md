@@ -7,4 +7,4 @@
 ![](https://github.com/cosmos-elegant/pic/blob/master/260C68DB-B227-43E5-8162-13A685EF25A0.jpg)    
   
 ## Record form    
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-26%2016-20-16.png)
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-26%2019-18-38.png)
