@@ -11,6 +11,6 @@
 ## Record form    
 
 ## Chart  
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-26%2019-21-19.png)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-28%2022-06-49.png)  
   
 ## Conclusion  
