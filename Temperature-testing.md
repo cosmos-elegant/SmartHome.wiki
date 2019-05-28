@@ -11,9 +11,7 @@
 ![](https://github.com/cosmos-elegant/pic/blob/master/TB29YM8i63z9KJjy0FmXXXiwXXa_!!815034968.jpg)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/TB2XnPzkcbI8KJjy1zdXXbe1VXa_!!815034968.jpg)  
   
-## Record form    
-
-## Chart  
+## Record form and Chart  
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-29%2007-14-42.png)  
   
 ## Conclusion  
