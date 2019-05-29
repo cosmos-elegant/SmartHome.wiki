@@ -15,7 +15,9 @@
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-29%2007-14-42.png)  
   
 ## Conclusion  
+Newton’s Law of Cooling  
   
+
 ## Reference  
 1. [Cooled Data: A Long Study of Watching Boiling Water Cool](http://jwilson.coe.uga.edu/emt668/EMAT6680.2002.Fall/Ledford/ledford12/cooled%20_data.html)  
 2. [Boiling Water     By  Janet Shiver  EMAT 6680](http://jwilson.coe.uga.edu/EMT668/EMAT6680.2003.fall/Shiver/assignment12/Boiling%20Water.htm)
