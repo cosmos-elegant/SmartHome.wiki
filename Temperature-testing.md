@@ -17,7 +17,7 @@
 ## Conclusion  
 Newton’s Law of Cooling  
 ![](https://github.com/cosmos-elegant/pic/blob/master/image026.png)    
-![](https://github.com/cosmos-elegant/pic/blob/master/image026.png)   
+![](https://github.com/cosmos-elegant/pic/blob/master/image016.png)   
 
 ## Reference  
 1. [Cooled Data: A Long Study of Watching Boiling Water Cool](http://jwilson.coe.uga.edu/emt668/EMAT6680.2002.Fall/Ledford/ledford12/cooled%20_data.html)  
