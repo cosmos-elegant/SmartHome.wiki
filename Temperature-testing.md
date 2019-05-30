@@ -15,7 +15,9 @@
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-30%2008-22-27.png)  
   
 ## Conclusion  
-Newton’s Law of Cooling is not suitable for boiling water in thermos cup, we can't get the stable k value. 
+Newton’s Law of Cooling is not suitable for boiling water in thermos cup, we can't get the stable k value.   
+  
+
 ![](https://github.com/cosmos-elegant/pic/blob/master/image026.png)    
 ![](https://github.com/cosmos-elegant/pic/blob/master/image016.png)      
 among them e≈2.7182818284     
