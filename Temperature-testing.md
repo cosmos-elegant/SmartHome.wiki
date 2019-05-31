@@ -7,7 +7,7 @@
 5. Fridge  
   
 
-![](https://github.com/cosmos-elegant/pic/blob/master/40d1f60c3fe914f92392ffa02e885b4f716ee810_400_400.jpeg)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-37-08.png)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/TB29YM8i63z9KJjy0FmXXXiwXXa_!!815034968.jpg)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/TB2XnPzkcbI8KJjy1zdXXbe1VXa_!!815034968.jpg)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/TB2ET0qkTnI8KJjSszgXXc8ApXa_!!3305375223.jpg)  
