@@ -15,7 +15,9 @@
 ## Record form and Chart  
 ### test data from thermos cup
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-03-13.png)  
-
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-31-45.png)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-32-01.png)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-31-27.png)  
 ### test data from beaker(Electric kettle)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2019-56-58.png)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2019-48-35.png)
