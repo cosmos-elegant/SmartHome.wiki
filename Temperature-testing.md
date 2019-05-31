@@ -12,10 +12,15 @@
 ![](https://github.com/cosmos-elegant/pic/blob/master/TB2XnPzkcbI8KJjy1zdXXbe1VXa_!!815034968.jpg)  
   
 ## Record form and Chart  
+### test data from thermos cup
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-30%2008-22-27.png)  
-  
+
+### test data from beaker  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2019-47-41.png)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2019-48-35.png)
+    
 ## Conclusion  
-Newton’s Law of Cooling is not suitable for boiling water in thermos cup, we can't get the stable k value.   
+   
   
 
 ![](https://github.com/cosmos-elegant/pic/blob/master/image026.png)    
