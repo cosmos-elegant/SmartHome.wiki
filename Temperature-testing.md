@@ -7,14 +7,14 @@
 5. Fridge  
   
 
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-37-08.png)  
+![]()  
 ![](https://github.com/cosmos-elegant/pic/blob/master/TB29YM8i63z9KJjy0FmXXXiwXXa_!!815034968.jpg)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/TB2XnPzkcbI8KJjy1zdXXbe1VXa_!!815034968.jpg)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/TB2ET0qkTnI8KJjSszgXXc8ApXa_!!3305375223.jpg)  
   
 ## Record form and Chart  
 ### test data from thermos cup
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-03-13.png)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-37-08.png)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-31-45.png)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-32-01.png)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-31-27.png)  
