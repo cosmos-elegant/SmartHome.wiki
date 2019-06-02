@@ -19,8 +19,11 @@
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-02%2014-28-19.png)  
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-02%2014-28-50.png)  
 ### test data from beaker(Electric kettle)  
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-02%2014-29-32.png)  
-  How to Calculate RMSE in Excel
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-02%2014-36-08.png)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-02%2014-35-57.png)
+  
+
+How to Calculate RMSE in Excel
 Here is a quick and easy guide to calculate RMSE in Excel. You will need a set of observed and predicted values:
 
 1 Enter headers
