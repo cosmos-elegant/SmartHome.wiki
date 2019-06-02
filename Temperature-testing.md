@@ -14,14 +14,12 @@
   
 ## Record form and Chart  
 ### test data from thermos cup
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-37-08.png)  
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-31-45.png)  
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-32-01.png)  
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2020-31-27.png)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-02%2014-25-46.png)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-02%2014-27-52.png)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-02%2014-28-19.png)  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-02%2014-28-50.png)  
 ### test data from beaker(Electric kettle)  
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2019-56-58.png)  
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-05-31%2019-48-35.png)
-  
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-02%2014-29-32.png)  
   How to Calculate RMSE in Excel
 Here is a quick and easy guide to calculate RMSE in Excel. You will need a set of observed and predicted values:
 
