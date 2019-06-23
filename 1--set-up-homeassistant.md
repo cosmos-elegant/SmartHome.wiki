@@ -38,4 +38,21 @@ Upgrading Home Assistant is simple, just repeat steps 3, 5 and 6.
 ## success  
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-23%2015-22-43.png)  
   
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-23%2015-16-48.png)
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-06-23%2015-16-48.png)  
+  
+## STARTING HOME ASSISTANT ON BOOT  
+sudo nano /etc/systemd/system/home-assistant@homeassistant.service  
+
+[Unit]  
+Description=Home Assistant  
+After=network-online.target  
+
+[Service]  
+Type=simple  
+User=%i  
+ExecStart=/srv/homeassistant/bin/hass -c "/home/homeassistant/.homeassistant"  
+
+[Install]  
+
+WantedBy=multi-user.target  
+
