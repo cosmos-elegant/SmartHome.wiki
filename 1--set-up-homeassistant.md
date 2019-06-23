@@ -30,6 +30,9 @@ $ source /srv/homeassistant/bin/activate
 (homeassistant)$ pip3 install --upgrade homeassistant  
   
 ## 7，RUN HOME ASSISTANT   
-hass 
+hass   
+  
+## UPGRADING HOME ASSISTANT  
+Upgrading Home Assistant is simple, just repeat steps 3, 5 and 6.  
  
 
