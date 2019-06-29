@@ -1,4 +1,4 @@
-## Add xiaomi gateway and group card  
+## 1 Add xiaomi gateway and group card  
 Edit configuration.yaml 
 <pre><font color="#06989A">#add xiaomi gateway</font>  
 xiaomi_aqara:  
@@ -24,3 +24,6 @@ group:
       - switch.wall_switch_right_158d0002234aaf #kitchen lamp 
   
 </pre>  
+  
+## 2 Download mobile phone app  
+![](https://github.com/cosmos-elegant/pic/blob/master/IMG_1822.PNG) 
