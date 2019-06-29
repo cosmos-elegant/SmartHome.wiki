@@ -1,4 +1,4 @@
-## Add xiaomi gateway 
+## Add xiaomi gateway and group card  
 Edit configuration.yaml 
 <pre><font color="#06989A">#add xiaomi gateway</font>  
 xiaomi_aqara:  
