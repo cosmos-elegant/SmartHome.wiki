@@ -4,7 +4,8 @@
     name: Aquarium lamp  
     host: 192.168.2.115  
     token: xxx5792e6dxxxxxxx49c6086dab9bcxxx   
-</pre>   
+</pre>  
+## Add aquarium lamp to living room     
 <pre>group:  
   living_room:  
     name: living room  
