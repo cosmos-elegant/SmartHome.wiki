@@ -17,5 +17,7 @@
 <font color="#06989A">#      - switch.bei_yang_tai_qu_nuan_qi </font>  
       - switch.aquarium_lamp  
       - switch.plug_158d000153de1f   
-</pre>   
+</pre>  
+## Add others    
+south balcony fan/range hoods/power amplifier    
     
