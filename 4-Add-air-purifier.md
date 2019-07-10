@@ -1,5 +1,5 @@
 ## Add air purifier   
- #add xiaomi air purifier  
+ <pre>#add xiaomi air purifier  
 fan:  
   - platform: xiaomi_miio  
     host: 192.168.2.56  
