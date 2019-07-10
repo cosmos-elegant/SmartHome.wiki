@@ -6,4 +6,17 @@ fan:
     token: XXXXXXXXXXXXXXXXXXXXXX   
     name: air purifier  
     model: zhimi.airpurifier.v6    
+</pre>   
+## Make a control panel       
+<pre>#add menu  
+input_select:  
+  xiaomi_ap_mode:  
+    name: mode   
+    icon: mdi:fan  
+    options:   
+      - "Auto"  
+      - "Sleep"  
+      - "Favourite"      
 </pre>  
+ 
+ 
