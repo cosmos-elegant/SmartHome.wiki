@@ -18,7 +18,7 @@ input_select:
       - "Sleep"  
       - "Favourite"      
 </pre>   
-## Add the board    
+## Add some function to above control panel    
 <pre> automation:  
   - alias: xiaomi_ap_get_mode  
     initial_state: true  
