@@ -68,9 +68,8 @@ input_select:
    
 ## Add the air purifier    
 
- https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-07-17%2016-46-08.png  
+ ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-07-17%2016-46-08.png)
 
 
 
-a
  
