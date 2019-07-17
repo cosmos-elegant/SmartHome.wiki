@@ -64,6 +64,8 @@ input_select:
           {% elif states.input_select.xiaomi_ap_mode.state == "Favourite" %}Favorite  
           {% endif %}    
 </per>  
+  
+   
 ## Add the air purifier    
 
  https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-07-17%2016-46-08.png  
