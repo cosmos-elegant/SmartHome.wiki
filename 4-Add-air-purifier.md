@@ -64,3 +64,5 @@ input_select:
           {% elif states.input_select.xiaomi_ap_mode.state == "Favourite" %}Favorite  
           {% endif %}    
 </per>   
+  
+test
