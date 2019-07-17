@@ -65,5 +65,25 @@ input_select:
           {% endif %}    
 </pre>   
 
-## Add the air purifier   
-![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-07-17%2016-46-08.png)
+## Add the air purifier card   
+![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-07-17%2016-46-08.png)  
+we add a card so,we can see more things now.  
+  
+### 1 add things   
+<pre> 
+ - platform: template  
+    sensors:  
+      xiaomi_ap_aqi:  
+        friendly_name: 客厅空气质量  
+        value_template: "{{ states.fan.kong_qi_jing_hua_qi.attributes.aqi }}"  
+        unit_of_measurement: 'AQI' 
+      xiaomi_ap_temp:  
+        friendly_name: 客厅温度  
+        value_template: "{{ states.fan.kong_qi_jing_hua_qi.attributes.temperature }}"  
+        unit_of_measurement: '°C'  
+      xiaomi_ap_humid:  
+        friendly_name: 客厅湿度  
+        value_template: "{{ states.fan.kong_qi_jing_hua_qi.attributes.humidity }}"  
+        unit_of_measurement: '%'  
+</pre>
+  
