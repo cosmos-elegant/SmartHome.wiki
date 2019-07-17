@@ -85,5 +85,12 @@ we add a card so,we can see more things now.
         friendly_name: 客厅湿度  
         value_template: "{{ states.fan.kong_qi_jing_hua_qi.attributes.humidity }}"  
         unit_of_measurement: '%'  
-</pre>
+</pre>  
+### 2 make a card  
+<pre>  
+      - sensor.xiaomi_ap_aqi  
+      - sensor.xiaomi_ap_temp  
+      - sensor.xiaomi_ap_humid   
+</pre> 
+
   
