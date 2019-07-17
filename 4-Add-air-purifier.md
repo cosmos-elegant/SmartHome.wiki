@@ -92,5 +92,5 @@ we add a card so,we can see more things now.
       - sensor.xiaomi_ap_temp  
       - sensor.xiaomi_ap_humid   
 </pre> 
-
+Do this things you can make a card,use the card you can see more things.
   
