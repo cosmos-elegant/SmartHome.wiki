@@ -69,7 +69,7 @@ input_select:
 ![](https://github.com/cosmos-elegant/pic/blob/master/Screenshot%20from%202019-07-17%2016-46-08.png)  
 we add a card so,we can see more things now.  
   
-### 1 add things   
+### 1 add aqi/temp/humid to sensor and show on ui     
 <pre> 
  - platform: template  
     sensors:  
@@ -86,11 +86,11 @@ we add a card so,we can see more things now.
         value_template: "{{ states.fan.kong_qi_jing_hua_qi.attributes.humidity }}"  
         unit_of_measurement: '%'  
 </pre>  
-### 2 make a card  
+### 2 make a air purifier card  
 <pre>  
       - sensor.xiaomi_ap_aqi  
       - sensor.xiaomi_ap_temp  
       - sensor.xiaomi_ap_humid   
 </pre> 
-Do this things you can make a card,use the card you can see more things.
+Do these things you can add aqi/temp/humid to the air purifier card.
   
