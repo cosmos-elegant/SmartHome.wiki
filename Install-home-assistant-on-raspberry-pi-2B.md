@@ -1,4 +1,4 @@
-# more things you can know if you watch the" 1 set up home assistant "  
+# more things you can know if you watch the" 1 set up home assistant[1 set up home assistant](https://github.com/cosmos-elegant/SmartHome/wiki/1--set-up-homeassistant) "  
 ## 0)INSTALL SOME DEPENDENCIES  
 <pre>  
 $ sudo apt-get update
