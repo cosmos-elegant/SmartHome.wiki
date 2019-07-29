@@ -12,5 +12,6 @@ sudo groupadd -f --system i2c
 sudo groupadd -f --system input  
 sudo groupadd -f --system spi  
 ## 5, install xubuntu desktop    
-sudo apt-get install xubuntu-desktop     
+sudo apt-get install xubuntu-desktop   
+    
 
